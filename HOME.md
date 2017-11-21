@@ -6,4 +6,8 @@ For a small fee GitHub will also give us the ability to have private projects an
 
 Actually, this is just an idea of something we could do. Please don't put anything really significant here until we all decide that we really want to use this process. In the mean time, feel free to fool around here.
 
+Keep in touch!
+* On FaceBook search for the group TechShop Orphans
+* On Slack join sfbayareamakers.slack.com
+
 We have a number of [documents created for TechShop Orphans](Document-Links).
